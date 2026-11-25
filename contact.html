@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – ORF.at</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="index.html">News</a></li>
+      <li><a href="top40.html">Ö3 Top 40</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <h1>
+      <a href="index.html">
+        <span>KONTAKT</span>
+        <img src="https://orf.at/mojo/1_4_1/storyserver//news/news/images/target_news.svg"
+             width="150" height="100" alt="ORF Logo">
+      </a>
+    </h1>
+    <address>
+      ORF-Zentrum<br>
+      Würzburggasse 30<br>
+      1136 Wien
+    </address>
+  </header>
+
+  <main>
+    <section aria-labelledby="kontakt-heading">
+      <h2 id="kontakt-heading">Nachricht senden</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Ihr Name:</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Ihre Email:</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="message">Ihre Nachricht:</label>
+          <textarea id="message" name="message" rows="10" required></textarea>
+        </p>
+
+        <p>
+          <label for="dsgvo">
+            <input type="checkbox" id="dsgvo" name="dsgvo" required>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum explicabo molestiae tenetur totam. Alias delectus dicta eius eligendi expedita iste iusto nesciunt placeat quod repellat suscipit, unde ut veritatis voluptatibus?
+          </label>
+        </p>
+
+        <button type="submit">Abschicken</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      ORF-Zentrum<br>
+      Würzburggasse 30<br>
+      1136 Wien
+    </address>
+
+    <nav class="footer-nav" aria-label="Rechtliches">
+      <ul>
+        <li><a href="#">Impressum</a></li>
+        <li><a href="#">Datenschutz</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
