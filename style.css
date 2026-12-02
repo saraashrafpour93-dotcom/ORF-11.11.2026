@@ -24,7 +24,7 @@ h2 {
   font-size: 1.5rem;
   margin-top: 2rem;
   margin-bottom: 1rem;
-  border-left: 0.5rem solid #0055a5;
+  border-left: 0.5rem solid #114576;
   padding-left: 0.75rem;
 }
 
@@ -40,13 +40,13 @@ p {
 
 /* Navigation & Hover */
 nav.site-nav {
-  background-color: #1a1a1a;
+  background-color: #0f0f0f;
   padding: 0.5rem 1rem;
 }
 
 nav.site-nav ul {
   list-style: none;
-  margin: 0;
+  margin:0;
   padding: 0;
   display: flex;
   gap: 1rem;
@@ -55,7 +55,7 @@ nav.site-nav ul {
 nav.site-nav a {
   display: block;
   padding: 0.5rem 0.9rem;
-  color: #fff;
+  color: #fffbfb;
   text-decoration: none;
   font-weight: 900;
   border-radius: 0.25rem;
